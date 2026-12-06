@@ -1,0 +1,20 @@
+{
+  "name": "dataframe_image",
+  "package": "dataframe_image",
+  "version": "1.0.0",
+  "title": "مكتبة dataframe_image — مكتبة dataframe_image للغة APL للغة APL",
+  "description": "مكتبة dataframe_image للغة APL. كلمات عربية للغة APL تلف حزمة dataframe_image.",
+  "entry": "dataframe_image_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dataframe_image"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dataframe_image"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dataframe_image"
+}
