@@ -1,0 +1,92 @@
+{
+ "lib": "dataframe_image",
+ "top": "dataframe_image",
+ "roots": [
+  "dataframe_image"
+ ],
+ "title": "مكتبة dataframe_image — مكتبة dataframe_image للغة APL للغة APL",
+ "funcs": 35,
+ "consts": 1,
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_بروسير_بلاتفورم",
+   "path": "dataframe_image.download-chrome-headless-shell.BrowserPlatform"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_بروسير_بلاتفورم_جلب_فولدير",
+   "path": "dataframe_image.download-chrome-headless-shell.BrowserPlatform.get_folder"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_بروسير_بلاتفورم_يدينتيفي_كورينت_وس",
+   "path": "dataframe_image.download-chrome-headless-shell.BrowserPlatform.identify_current_os"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_تشروم_ريليس_تشانيل",
+   "path": "dataframe_image.download-chrome-headless-shell.ChromeReleaseChannel"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_جد_يكسيكوتابل_مسار",
+   "path": "dataframe_image.download-chrome-headless-shell.find_executable_path"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_جلب_آخر_كنون_جود_ريليس_فور_تشانيل",
+   "path": "dataframe_image.download-chrome-headless-shell.get_last_known_good_release_for_channel"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_دونلود_ملف",
+   "path": "dataframe_image.download-chrome-headless-shell.download_file"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_ريسولف_بويلد_يد",
+   "path": "dataframe_image.download-chrome-headless-shell.resolve_build_id"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_ريسولف_دونلود_مسار",
+   "path": "dataframe_image.download-chrome-headless-shell.resolve_download_path"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_ريسولف_دونلود_ورل",
+   "path": "dataframe_image.download-chrome-headless-shell.resolve_download_url"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_ريلاتيف_يكسيكوتابل_مسار",
+   "path": "dataframe_image.download-chrome-headless-shell.relative_executable_path"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_مين",
+   "path": "dataframe_image.download-chrome-headless-shell.main"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_يكستراكت_اضمم",
+   "path": "dataframe_image.download-chrome-headless-shell.extract_zip"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_ينسور_ديريكتوري_يكسيستس",
+   "path": "dataframe_image.download-chrome-headless-shell.ensure_directory_exists"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_تشروم_FOR_تيستينج_بوبليك_BASE_URL",
+   "path": "dataframe_image.download-chrome-headless-shell.CHROME_FOR_TESTING_PUBLIC_BASE_URL"
+  },
+  {
+   "name": "داتافرام_يماج_دونلود_تشروم_هيدليس_شيل_تشروم_LAST_KNOWN_GOOD_فيرسيون",
+   "path": "dataframe_image.download-chrome-headless-shell.CHROME_LAST_KNOWN_GOOD_VERSION"
+  }
+ ],
+ "mods": [
+  "dataframe_image.converter.browser.base",
+  "dataframe_image.converter.browser.base.BrowserConverter",
+  "dataframe_image.converter.browser.chrome_converter",
+  "dataframe_image.converter.browser.chrome_converter.ChromeConverter",
+  "dataframe_image.converter.browser.html2image_converter",
+  "dataframe_image.converter.browser.html2image_converter.Html2ImageConverter",
+  "dataframe_image.converter.browser.playwright_converter",
+  "dataframe_image.converter.browser.playwright_converter.AsyncPlayWrightConverter",
+  "dataframe_image.converter.browser.playwright_converter.PlayWrightConverter",
+  "dataframe_image.converter.browser.selenium_converter",
+  "dataframe_image.converter.browser.selenium_converter.SeleniumConverter",
+  "dataframe_image.converter.matplotlib_table",
+  "dataframe_image.converter.matplotlib_table.MatplotlibTableConverter",
+  "dataframe_image.pd_html"
+ ]
+}
