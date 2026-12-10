@@ -3,7 +3,7 @@
  "package": "dataframe_image",
  "version": "1.0.0",
  "title": "مكتبة dataframe_image للغة APL",
- "description": "مكتبة dataframe_image للغة APL. كلمات عربية للغة APL تلف حزمة dataframe_image.",
+ "description": "تحويل DataFrames إلى صور بأسماء عربية: بناء HTML صالح وتنسيق الجداول.",
  "entry": "dataframe_image_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
